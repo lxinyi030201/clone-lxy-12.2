@@ -17,7 +17,7 @@ def dbs():
     return(render_template("dbs.html"))
 
 @app.route("/DbsPrediction", methods=["GET","POST"])
-def DbsPrediction():
+def qon():
     q = float(request.form.get("q"))
     model = joblib.load("dbs.jl")
     r = model.predict([[q]])
